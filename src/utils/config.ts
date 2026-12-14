@@ -70,6 +70,9 @@ type ConfigType = AllRequired<
       // Upper limit on the number of threads for parallel processing
       network: number; // network access
     };
+    archive: {
+      enableCnWinDEV: boolean;
+    };
     cli: {
       autoExit: boolean; // Whether to exit the tool without waiting for key input when the exit code is 0
     };
@@ -94,7 +97,7 @@ const initialConfig: ConfigType = {
     api: {
       akEndfield: {
         appCode: {
-          game: { osWinRel: 'YDUTE5gscDZ229CW', cnWinRel: '6LL0KJuqHBVz33WK', cnWinDEV: 'XXXXXXXXXXXXXXXX' },
+          game: { osWinRel: 'YDUTE5gscDZ229CW', cnWinRel: '6LL0KJuqHBVz33WK', cnWinDEV: 'DtPIU2c3bP4Y9Rpo' },
           launcher: { osWinRel: 'TiaytKBUIEdoEwRT', osWinRelEpic: 'BBWoqCzuZ2bZ1Dro', cnWinRel: 'abYeZZ16BPluCFyT' },
           accountService: { osWinRel: 'd9f6dbb6bbd6bb33', skport: '6eb76d4e13aa36e6', binding: '3dacefa138426cfe' },
           u8: { osWinRel: '973bd727dd11cbb6ead8' },
@@ -139,6 +142,7 @@ const initialConfig: ConfigType = {
     retryCount: 5,
   },
   threadCount: { network: 16 },
+  archive: { enableCnWinDEV: false },
   cli: { autoExit: false },
   logger: {
     logLevel: 0,

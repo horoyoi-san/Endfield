@@ -70,16 +70,20 @@ export const getGameTargets = (): GameTarget[] => {
       launcherSubChannel: cfg.subChannel.cnWinRelBilibili,
       dirName: String(cfg.channel.cnWinRelBilibili),
     },
-    {
-      name: 'DEV',
-      region: 'cn',
-      appCode: cfg.appCode.game.cnWinDEV,
-      launcherAppCode: cfg.appCode.launcher.cnWinRel,
-      channel: cfg.channel.cnWinDEV,
-      subChannel: cfg.subChannel.cnWinDEV,
-      launcherSubChannel: cfg.subChannel.cnWinDEV,
-      dirName: 'dev',
-    },
+    ...(appConfig.archive.enableCnWinDEV
+      ? [
+          {
+            name: 'DEV',
+            region: 'cn' as const,
+            appCode: cfg.appCode.game.cnWinDEV,
+            launcherAppCode: cfg.appCode.launcher.cnWinRel,
+            channel: cfg.channel.cnWinDEV,
+            subChannel: cfg.subChannel.cnWinDEV,
+            launcherSubChannel: cfg.subChannel.cnWinDEV,
+            dirName: 'dev',
+          },
+        ]
+      : []),
   ];
 };
 

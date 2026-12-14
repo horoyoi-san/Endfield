@@ -10,7 +10,7 @@ network:
         game:
           osWinRel: YDUTE5gscDZ229CW
           cnWinRel: 6LL0KJuqHBVz33WK
-          cnWinDEV: XXXXXXXXXXXXXXXX
+          cnWinDEV: DtPIU2c3bP4Y9Rpo
         launcher:
           osWinRel: TiaytKBUIEdoEwRT
           osWinRelEpic: BBWoqCzuZ2bZ1Dro
@@ -65,6 +65,8 @@ network:
   retryCount: 5
 threadCount:
   network: 16
+archive:
+  enableCnWinDEV: false
 cli:
   autoExit: false
 logger:
