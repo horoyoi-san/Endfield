@@ -18,12 +18,18 @@
       "subChannel": "#DEFAULT",
       "lang": "it-it",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:it-it",
-      "version": "2892ac59c10597536a3131564b0edba2",
+      "version": "d44e55313921d58f75384bc364147f58",
       "onlineList": [
         {
-          "cid": "8931",
-          "version": 1798512203,
-          "needRedDot": false,
+          "cid": "9848",
+          "version": 1798539226,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
+          "cid": "5500",
+          "version": 1798549439,
+          "needRedDot": true,
           "needPopup": false
         },
         {
@@ -135,6 +141,12 @@
           "needPopup": false
         },
         {
+          "cid": "1356",
+          "version": 1798525761,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "6417",
           "version": 1797410671,
           "needRedDot": true,
@@ -214,23 +226,41 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798512204,
+      "updatedAt": 1798552800,
       "list": [
         {
-          "cid": "8931",
+          "cid": "9848",
           "format": "list",
           "type": 0,
-          "tab": "updates",
+          "tab": "events",
           "orderType": 1,
           "orderWeight": 1,
           "displayType": "rich_text",
-          "startAt": 1798509600,
-          "focus": 1,
-          "title": "Avviso di aggiornamento rapido",
-          "header": "29/12: avviso di aggiornamento rapido",
+          "startAt": 1798549200,
+          "focus": 0,
+          "title": "Guida alla nuova versione",
+          "header": "Guida alla nuova versione ora disponibile",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261228/104d86bd45b6c31f149185c9da69539c.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(31, 35, 41);\">Gentile Endministrator,</span></p><p><span style=\"color: rgb(31, 35, 41);\">I server saranno sottoposti a un aggiornamento rapido dal giorno 29/12/2026 alle 07:45 al giorno 29/12/2026 alle 07:55 (</span>UTC-5<span style=\"color: rgb(31, 35, 41);\">). Durante questo periodo, gli Endministrator verranno disconnessi e non potranno accedere al gioco. Ti ringraziamo per la comprensione e ci scusiamo per eventuali disagi causati da questo aggiornamento!</span></p><p></p><p>▼// Dettagli dell'aggiornamento</p><p><span style=\"color: rgb(0, 0, 0);\">· Aggiornate le risorse per il prossimo evento accesso a tempo limitato [Anomalia pallida].</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\">▼// Compensazione per l'aggiornamento</span></p><p><span style=\"color: rgb(31, 35, 41);\">· 1 potenziamento di Lucidità d'emergenza</span></p><p></p><p>Periodo di distribuzione: 29/12/2026 dopo l'aggiornamento rapido, prima del prossimo aggiornamento e manutenzione della versione</p><p>Idoneità: tutti gli Endministrator che si sono registrati e hanno creato un personaggio prima dell'aggiornamento del 29/12/2026 alle 07:45 (UTC-5)</p><p><span style=\"color: rgb(31, 35, 41);\">Nota: riscattabile dopo aver sbloccato la funzione Posta. La mail è valida per 30 giorni. Assicurati di riscattarla in tempo.</span></p><p></p><p><span style=\"color: rgb(31, 35, 41);\">Grazie per l'interesse e il sostegno dimostrati per Arknights: Endfield, Endministrator!</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261228/1756c28a79b61e0e9dfea4882bde785b.jpg\" data-width=\"1650\" data-height=\"300\"><p>La pagina della guida alla nuova versione [La fine del Pallido] è ora disponibile. Preregistrati e scopri i contenuti della nuova versione per riscattare un totale di 2.000 [Oroberilli], 10.000 [Crediti-T], 8 [vettori cognitivi elementari] e 4 [set per ispezione armi].<br>Periodo di preregistrazione e riscatto delle ricompense: 29 dicembre 2026 - 7 gennaio 2027 alle 04:00 (UTC+8).<br><br><strong>▼// Link alla pagina<br></strong>Puoi accedere alla pagina della guida alla nuova versione tramite il link sottostante, Endministrator.<br><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://endfield.gryphline.com/version_briefing/latest?u8_token={u8_token}&amp;server={server}\">&gt;&gt;Fai clic per procedere</a><br><br><strong>▼// Requisiti per le ricompense<br></strong>Accedi al tuo account di gioco dalla pagina della guida alla nuova versione e concludi la creazione del personaggio in Arknights: Endfield.<br><br><strong>▼// Istruzioni per il riscatto delle ricompense<br></strong>Ricompense di preregistrazione: fai clic su [Pre-registrati] nella pagina durante il periodo di preregistrazione. Al completamento della preregistrazione, riceverai 500 [Oroberilli]. Dopo l'aggiornamento della versione [La fine del Pallido], verranno distribuiti i restanti 500 [Oroberilli].<br>Al termine del periodo di preregistrazione, la pagina di preregistrazione verrà rimossa. Non sarà più possibile preregistrarsi né ottenere le ricompense di preregistrazione del periodo corrente.<br>Ricompense di consultazione: durante il periodo di preregistrazione, consulta i contenuti della nuova versione e fai clic su [Riscatta ricompense] nella pagina per riscattare la tua ricompensa. Al termine del periodo di riscatto, non sarà più possibile riscattare le ricompense del periodo corrente.<br>Una volta completata la preregistrazione o riscattate le ricompense di consultazione, queste verranno recapitate alla posta di gioco del personaggio associato all'account attualmente connesso. Ogni account di gioco può ricevere una sola volta le ricompense di una data guida alla nuova versione.<br><br>※ Consulta la pagina per maggiori dettagli.</p>",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "5500",
+          "format": "list",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 1,
+          "displayType": "rich_text",
+          "startAt": 1798548900,
+          "focus": 0,
+          "title": "Pass mensile dell'anniversario",
+          "header": "Evento tributo [Pass mensile dell'anniversario]",
+          "jumpButton": null,
+          "data": {
+            "html": "<p></p><img src=\"https://web-static.hg-cdn.com/upload/image/20261222/069c739ff066852bd9a7e1d9fa9358cc.png\" alt=\"\"><p><br></p><p><strong>▼// Periodo evento</strong><br>29 dicembre 2026 dopo l'aggiornamento rapido - 1° febbraio 2027 alle 04:00 (fuso orario del server)</p><p><br></p><p><strong>▼// Ricompense evento</strong><br>Durante l'evento puoi ricevere fino a 6.000 [Oroberilli], 30 [potenziamenti di Lucidità d'emergenza] e 120 [permessi d'uso di Lucidità].</p><p><br></p><p><strong>▼// Criteri di partecipazione</strong><br>Aver completato la missione principale [Capitolo I - Elaborazione I: Sotto assedio]</p><p><br></p><p><strong>▼// Dettagli evento</strong><br>· Durante l'evento, accedi ogni giorno per riscattare 200 [Oroberilli], 1 [potenziamento di Lucidità d'emergenza] e 4 [permessi d'uso di Lucidità].<br>· Le ricompense giornaliere dell'evento vengono aggiornate ogni giorno alle 04:00 (fuso orario del server). Le ricompense che non hai riscattato in un determinato giorno, perché non hai effettuato l'accesso al gioco, non verranno inviate nuovamente. Ricordati di accedere e riscuotere le tue ricompense in tempo, Endministrator.<br>· Il [Pass mensile dell'anniversario] e il [Pass mensile] possono essere attivi contemporaneamente e il numero di volte in cui puoi riscuotere le ricompense viene calcolato separatamente. Durante l'evento, le ricompense dell'accesso giornaliero del [Pass mensile dell'anniversario] si possono riscattare per un massimo di 30 volte in totale.</p><p><br></p><p>※ Fuso orario del server Asia: UTC+8<br>※ Fuso orario del server Americas / Europe: UTC-5<br>※ Per maggiori dettagli, fai riferimento alle informazioni nel gioco.</p>",
             "linkType": 1
           }
         },
@@ -304,7 +334,7 @@
           "header": "Arknights: Endfield, note di patch",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20260903/884f151ebf9975d3c2b884819c2bce3b.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Gentile Endministrator,</span></p><p><span style=\"color: rgb(0, 0, 0);\">Per garantire un'esperienza migliore, continueremo a ottimizzare il gioco e a risolvere i problemi man mano che si presentano. Questo aggiornamento include le seguenti correzioni:</span></p><p><br><span style=\"color: rgb(0, 0, 0);\">▼// Aggiornamenti e correzioni</span></p><p>■ 15.12.2026 (UTC-5)</p><p>· Risolto un problema episodico per cui [Nefarith \"Conquistatrice\"] poteva comportarsi in modo anomalo durante la seconda fase del livello [Il male svelato: Nefarith] a difficoltà VII o superiore in [Monumento d'ombra: Despota armato].</p><p>· Risolto un problema episodico per cui, quando veniva usata l'abilità suprema di un operatore non controllato, l'animazione dell'abilità suprema non veniva eseguita correttamente.</p><p></p><p>■ 04.12.2026 (UTC-5)</p><p>· Risolto un problema per cui, in determinate circostanze, lo stato di combattimento dell'operatore controllato era anomalo nel livello [Il male svelato: Triaggelos] di [Monumento d'ombra: Despota armato].</p><p></p><p>■ 30.11.2026 (UTC-5)</p><p>· Risolto un problema per cui l'hitbox di collisione del [fungo arcobaleno] permaneva in seguito alla scomparsa del fungo.</p><p>· Migliorato il limite di posizionamento per le unità logistiche dei tubi nell'area [Wuling - Diga vecchia].</p><p></p><p>■ 27.11.2026 (UTC-5)</p><p>· Risolto un problema per cui, in determinate circostanze, sconfiggere i nemici a guardia delle ife maligne nella missione secondaria [Waffle alla riscossa: il ritorno] non attivava il completamento dell'obiettivo, impedendo l'avanzamento della missione.</p><p></p><p>■ 26.11.2026 (UTC-5)</p><p>· Risolto un problema per cui, durante la missione secondaria [Waffle alla riscossa: l'avventura], prima di parlare con il PNG [Roger] alcune aree della mappa erano ostruite in modo anomalo.</p><p>· Risolto un problema episodico per cui, durante la missione secondaria [Waffle alla riscossa: l'avventura], l'obiettivo di missione non poteva essere completato nel percorso verso la Sommità della diga e di conseguenza non era possibile fare progressi nella missione.</p><p>· Risolto un problema per cui equipaggiare il dispositivo personale [dispositivo di supporto esplosivo di Wuling] impediva ad alcune rocce e alcuni muri di venire distrutti con l'[esplosivo industriale].</p><p>· Risolto un problema per cui, in determinate circostanze, i modelli delle armi nella [Sezione espositiva pistole pesanti] di [OMV Dijiang - Sezione espositiva] venivano mostrati in modo anomalo.</p><p>· Ottimizzate alcune espressioni testuali nel gioco.</p><p></p><p>■ 25.11.2026 (UTC-5)</p><p>· Modificata la descrizione oggetto della [batteria AC di Wuling]. Questo tipo di batteria può essere ottenuto tramite le strutture di confezionamento e può essere usato per generare elettricità e caricare le strutture. Tuttavia, non può essere scambiato all'avamposto.</p><p>· Risolto un problema per cui, usando il dispositivo di rimbalzo per raggiungere la piattaforma opposta nel quarto spazio protocollare [Compensazione ottica] del set spaziale [Esplorazione del mistero - Luce oltre il dipinto], l'operatore controllato poteva morire dopo aver toccato terra e pertanto non era possibile progredire nella sfida.</p><p>· Risolto un problema su dispositivi mobili per cui il suggerimento relativo al cambio degli Strumenti rapidi veniva visualizzato in modo anomalo durante il tutorial sul lancio dei waffle al miele.</p><p>· Migliorati i movimenti dell'operatrice da 6★ [Kay] in determinate circostanze.</p><p>· Risolto un problema nella missione [Waffle alla riscossa: il ritorno] per cui [Kay] si comportava in modo anomalo nel filmato dopo aver eliminato la massa ifale maligna.</p><p>· Risolto un problema per cui i livelli dei nemici incontrati in [sedimento energetico ostico: Diga vecchia] non corrispondevano a quelli mostrati nelle [Info nemici].</p><p></p><p><span style=\"color: rgb(0, 0, 0);\">Gli aggiornamenti e le correzioni di cui sopra saranno effettivi dopo il riavvio del client. Siamo spiacenti per eventuali disagi.</span></p><p><span style=\"color: rgb(0, 0, 0);\">Grazie ancora per l'interesse e il sostegno dimostrati per Arknights: Endfield, Endministrator!</span></p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20260903/884f151ebf9975d3c2b884819c2bce3b.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\">Gentile Endministrator,</span></p><p><span style=\"color: rgb(0, 0, 0);\">Per garantire un'esperienza migliore, continueremo a ottimizzare il gioco e a risolvere i problemi man mano che si presentano. Questo aggiornamento include le seguenti correzioni:</span></p><p><br><span style=\"color: rgb(0, 0, 0);\">▼// Aggiornamenti e correzioni</span></p><p>■ 29.12.2026 (UTC-5)</p><p>· Risolto un problema episodico nello spazio protocollare [Prova di osservazione fungina] di [Esplorazione del mistero - Micologia esoterica] per cui l'interazione con i meccanismi di alcuni enigmi risultava anomala.</p><p>· Risolto un problema episodico in [Darkjack della strega] per cui alcuni Benefici della strega non avevano l'effetto previsto.</p><p>· Risolto un problema episodico in [Darkjack della strega] per cui l'uso della [foil: Redivivo] per scartare una carta poteva causare un conteggio di sballo anomalo.</p><p>· Adattate le scorciatoie per cambiare scheda nell'interfaccia [Info giocatore] di [Darkjack della strega] su PC.</p><p>· Ottimizzate le regole di ordinamento delle carte per il mazzo personale del giocatore in [Darkjack della strega].</p><p></p><p>■ 15.12.2026 (UTC-5)</p><p>· Risolto un problema episodico per cui [Nefarith \"Conquistatrice\"] poteva comportarsi in modo anomalo durante la seconda fase del livello [Il male svelato: Nefarith] a difficoltà VII o superiore in [Monumento d'ombra: Despota armato].</p><p>· Risolto un problema episodico per cui, quando veniva usata l'abilità suprema di un operatore non controllato, l'animazione dell'abilità suprema non veniva eseguita correttamente.</p><p></p><p>■ 04.12.2026 (UTC-5)</p><p>· Risolto un problema per cui, in determinate circostanze, lo stato di combattimento dell'operatore controllato era anomalo nel livello [Il male svelato: Triaggelos] di [Monumento d'ombra: Despota armato].</p><p></p><p>■ 30.11.2026 (UTC-5)</p><p>· Risolto un problema per cui l'hitbox di collisione del [fungo arcobaleno] permaneva in seguito alla scomparsa del fungo.</p><p>· Migliorato il limite di posizionamento per le unità logistiche dei tubi nell'area [Wuling - Diga vecchia].</p><p></p><p>■ 27.11.2026 (UTC-5)</p><p>· Risolto un problema per cui, in determinate circostanze, sconfiggere i nemici a guardia delle ife maligne nella missione secondaria [Waffle alla riscossa: il ritorno] non attivava il completamento dell'obiettivo, impedendo l'avanzamento della missione.</p><p></p><p>■ 26.11.2026 (UTC-5)</p><p>· Risolto un problema per cui, durante la missione secondaria [Waffle alla riscossa: l'avventura], prima di parlare con il PNG [Roger] alcune aree della mappa erano ostruite in modo anomalo.</p><p>· Risolto un problema episodico per cui, durante la missione secondaria [Waffle alla riscossa: l'avventura], l'obiettivo di missione non poteva essere completato nel percorso verso la Sommità della diga e di conseguenza non era possibile fare progressi nella missione.</p><p>· Risolto un problema per cui equipaggiare il dispositivo personale [dispositivo di supporto esplosivo di Wuling] impediva ad alcune rocce e alcuni muri di venire distrutti con l'[esplosivo industriale].</p><p>· Risolto un problema per cui, in determinate circostanze, i modelli delle armi nella [Sezione espositiva pistole pesanti] di [OMV Dijiang - Sezione espositiva] venivano mostrati in modo anomalo.</p><p>· Ottimizzate alcune espressioni testuali nel gioco.</p><p></p><p>■ 25.11.2026 (UTC-5)</p><p>· Modificata la descrizione oggetto della [batteria AC di Wuling]. Questo tipo di batteria può essere ottenuto tramite le strutture di confezionamento e può essere usato per generare elettricità e caricare le strutture. Tuttavia, non può essere scambiato all'avamposto.</p><p>· Risolto un problema per cui, usando il dispositivo di rimbalzo per raggiungere la piattaforma opposta nel quarto spazio protocollare [Compensazione ottica] del set spaziale [Esplorazione del mistero - Luce oltre il dipinto], l'operatore controllato poteva morire dopo aver toccato terra e pertanto non era possibile progredire nella sfida.</p><p>· Risolto un problema su dispositivi mobili per cui il suggerimento relativo al cambio degli Strumenti rapidi veniva visualizzato in modo anomalo durante il tutorial sul lancio dei waffle al miele.</p><p>· Migliorati i movimenti dell'operatrice da 6★ [Kay] in determinate circostanze.</p><p>· Risolto un problema nella missione [Waffle alla riscossa: il ritorno] per cui [Kay] si comportava in modo anomalo nel filmato dopo aver eliminato la massa ifale maligna.</p><p>· Risolto un problema per cui i livelli dei nemici incontrati in [sedimento energetico ostico: Diga vecchia] non corrispondevano a quelli mostrati nelle [Info nemici].</p><p></p><p><span style=\"color: rgb(0, 0, 0);\">Gli aggiornamenti e le correzioni di cui sopra saranno effettivi dopo il riavvio del client. Siamo spiacenti per eventuali disagi.</span></p><p><span style=\"color: rgb(0, 0, 0);\">Grazie ancora per l'interesse e il sostegno dimostrati per Arknights: Endfield, Endministrator!</span></p>",
             "linkType": 1
           }
         },
@@ -558,6 +588,25 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261120/ae43dd293881488ed1ab5cba016101ed.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Periodo dell'evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Durante la versione [Ci vediamo nel Mondospora]</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Orario di inizio dell'accelerazione della costruzione: 2026/12/31 06:00 (orario del server)</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Ricompense dell'evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">Durante l'evento, accumula progresso della ricostruzione e completa le attività di costruzione per ottenere ricompense tra cui: 1.000 [Oroberilli], [cassa a scelta di sviluppo avanzato II], [vettore cognitivo avanzato], [simbolo di perseveranza] e [liquido per ori-artificio v1].</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Requisiti per partecipare</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Aver completato la missione principale [Capitolo II - Elaborazione VII: Il sole calante persiste ostinatamente]</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Aver completato la missione secondaria [Io sogno waffle al miele]</span></p><p></p><p><span style=\"color: rgb(0, 0, 0);\"><strong>▼// Dettagli dell'evento</strong></span></p><p><span style=\"color: rgb(0, 0, 0);\">· Durante l'evento, avanza nelle missioni per sbloccare la modalità di gioco [Ricostruzione dell'Area interdetta] e le relative tecnologie del SIA, quindi usa la fabbrica del SIA per produrre i rifornimenti necessari al progetto Ricostruzione dell'Area interdetta, accumulare progresso della ricostruzione e completare le attività di costruzione per ottenere le ricompense.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Negli ultimi 7 giorni dell'evento avrà inizio l'accelerazione della costruzione. Durante questo periodo, ogni rifornimento riuscito assegna progresso della ricostruzione aggiuntivo.</span></p><p><span style=\"color: rgb(0, 0, 0);\">· Al termine dell'evento costruzione [Costruzione della schiera: Rimargina la vecchia ferita], non sarà più possibile completare le attività di costruzione né riscattare le ricompense corrispondenti. Tuttavia, sarà ancora possibile giocare a [Ricostruzione dell'Area interdetta] e ottenere ricompense per il progresso della ricostruzione. Tieni d'occhio il calendario dell'evento e riscatta le tue ricompense per tempo, Endministrator.</span></p><p></p><p></p><p><span style=\"color: rgb(0, 0, 0);\">※Fuso orario del server Asia: UTC+8</span></p><p><span style=\"color: rgb(0, 0, 0);\">※Fuso orario del server Americas / Europe: UTC-5</span></p><p><span style=\"color: rgb(0, 0, 0);\">※ Per maggiori dettagli sull'evento, consulta il [Centro eventi] del gioco.</span></p>",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "1356",
+          "format": "list",
+          "type": 0,
+          "tab": "news",
+          "orderType": 1,
+          "orderWeight": 4,
+          "displayType": "picture",
+          "startAt": 1798552800,
+          "focus": 0,
+          "title": "Giornata lavorativa di Warfarin",
+          "header": "",
+          "jumpButton": null,
+          "data": {
+            "url": "https://web-static.hg-cdn.com/upload/image/20261229/c0be74aa6757e6e2c2bcf250952ad021.png",
+            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fweb%3Furl%3Dhttps%253A%252F%252Fact.skport.com%252Fmini-game%252Fworkday%253Fheader%253D0%2526hg_media%253Dgame%2526hg_link_campaign%253Dannouncement%2526hg_link_name%253Dworkday",
             "linkType": 1
           }
         },
