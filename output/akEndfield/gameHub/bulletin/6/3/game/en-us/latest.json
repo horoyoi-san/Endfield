@@ -18,7 +18,7 @@
       "subChannel": "#DEFAULT",
       "lang": "en-us",
       "key": "0:Windows:3:#DEFAULT:#DEFAULT:en-us",
-      "version": "d44e55313921d58f75384bc364147f58",
+      "version": "43b213d83f534c1a949f61f9c37a670e",
       "onlineList": [
         {
           "cid": "9848",
@@ -81,6 +81,12 @@
           "needPopup": false
         },
         {
+          "cid": "3023",
+          "version": 1798437776,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "3024",
           "version": 1797917235,
           "needRedDot": true,
@@ -101,6 +107,12 @@
         {
           "cid": "6411",
           "version": 1795429868,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
+          "cid": "4690",
+          "version": 1798274096,
           "needRedDot": true,
           "needPopup": false
         },
@@ -141,6 +153,12 @@
           "needPopup": false
         },
         {
+          "cid": "6414",
+          "version": 1798616633,
+          "needRedDot": true,
+          "needPopup": false
+        },
+        {
           "cid": "1356",
           "version": 1798525761,
           "needRedDot": true,
@@ -159,20 +177,8 @@
           "needPopup": false
         },
         {
-          "cid": "3027",
-          "version": 1796613436,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
           "cid": "7279",
           "version": 1796210328,
-          "needRedDot": true,
-          "needPopup": false
-        },
-        {
-          "cid": "6419",
-          "version": 1796113411,
           "needRedDot": true,
           "needPopup": false
         },
@@ -226,7 +232,7 @@
         }
       ],
       "popupVersion": 0,
-      "updatedAt": 1798552800,
+      "updatedAt": 1798646400,
       "list": [
         {
           "cid": "9848",
@@ -334,7 +340,7 @@
           "header": "Arknights: Endfield Patch Notes",
           "jumpButton": null,
           "data": {
-            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261126/3a3421f0fe40395a59749cad542db52a.png\" data-width=\"1650\" data-height=\"300\"><p>Dear Endministrator,<br>To ensure a better experience, we'll continue to optimize the game and fix issues as they arise. This update includes the following fixes:</p><p></p><p>▼// Updates &amp; Fixes</p><p>■ 2026-12-29 (UTC-5)</p><p>· Fixed a circumstantial issue in the [Fungi Vision Test] Protocol Space of [Delver of the Cryptic - Esoteric Mycology] where certain puzzle mechanisms could be interacted with abnormally.</p><p>· Fixed a circumstantial issue in [Witch's Darkjack] where certain Witch Boons failed to take effect as intended.</p><p>· Fixed a circumstantial issue in [Witch's Darkjack] where using [Foil: Revenant] to discard a card could cause the bust tally to become abnormal.</p><p>· Adjusted the hotkeys for switching tabs in the [Player Info] interface of [Witch's Darkjack] on PC.</p><p>· Optimized the card sorting rules for the player's personal deck in [Witch's Darkjack].</p><p></p><p>■ 2026-12-15 (UTC-5)</p><p>· Fixed a circumstantial issue where [\"Conqueror\" Nefarith] could occasionally behave abnormally during the second phase of the [Nefarious Revealed: Nefarith] stage on difficulty Ⅶ or higher in [Umbral Monument: Despot Weaponized].</p><p>· Fixed a circumstantial issue where, when casting the ultimate of a non-controlled operator, the ultimate's animation did not play as intended.</p><p></p><p><span style=\"color: rgb(0, 0, 0);\">■ 2026-12-04 (UTC-5)</span></p><p>· <span style=\"color: rgb(0, 0, 0);\">Fixed an issue where, under certain circumstances, the controlled operator’s combat status was abnormal in the [Nefarious Revealed: Triaggelos] stage of [Umbral Monument: Despot Weaponized].</span></p><p></p><p>■ 2026-11-30 (UTC-5)</p><p>· Fixed an issue that caused [rainbow mushroom]'s collision hitbox to remain even after it disappeared.</p><p>· Improved the placement limit for pipe logistics units in the [Wuling – Old Dam] area.</p><p></p><p>■ 2026-11-27 (UTC-5)</p><p>· Fixed an issue where, under certain circumstances, defeating the enemies guarding the malignant threads in the side mission [Waffles to the Rescue: Return] would not complete the mission objective, preventing further progression.</p><p></p><p>■ 2026-11-26 (UTC-5)</p><p>· Fixed an issue where, during the side mission [Waffles to the Rescue: Adventure], prior to chatting with NPC [Roger], certain areas of the map were abnormally obstructed.</p><p>· Fixed a circumstantial issue where, during the side mission [Waffles to the Rescue: Adventure], the mission objective could not be completed while heading to the Dam Crest, thus preventing mission progression.</p><p>· Fixed an issue where equipping the personal device [Wuling Explosive Support Device] prevented certain rocks and walls from being demolished with the [Industrial Explosive].</p><p>· Fixed an issue where, under certain circumstances, weapon models displayed abnormally in the [Handcannon Display Section] of [OMV Dijiang - Display Section].</p><p>· Optimized a number of in-game textual expressions.</p><p></p><p>■ 2026-11-25 (UTC-5)</p><p>· Fixed the item description of [HC Wuling Battery]. This type of battery can be obtained through packaging facilities and used to generate power and charge facilities. However, it cannot be used as an outpost trading good.</p><p>· Fixed an issue where using the Bounce Device to reach the opposite platform in the fourth Protocol Space [Optical Offset] of the [Delver of the Cryptic - Fade Beyond the Painting] spatial set could cause the controlled operator to die after touching the ground, preventing further progress in the challenge.</p><p>· Fixed an issue on mobile where the Easy Tools switching hint was displayed abnormally during the tutorial on launching honey waffles.</p><p>· Improved the 6★ operator [Kay]'s movements under specific circumstances.</p><p>· Fixed an issue in the mission [Waffles to the Rescue: Return] where [Kay] acted abnormally in the cutscene after eliminating the Malignant Hyphal Mass.</p><p>· Fixed an issue where the levels of enemies encountered in [Severe Energy Alluvium: Old Dam] did not match those shown in [Enemy Intel].</p><p></p><p>The above updates and fixes will take effect after you restart the client. We sincerely apologize for any inconvenience caused.<br>Thank you for your continued interest and support for Arknights: Endfield, Endministrator!</p>",
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261126/3a3421f0fe40395a59749cad542db52a.png\" data-width=\"1650\" data-height=\"300\"><p>Dear Endministrator,<br>To ensure a better experience, we'll continue to optimize the game and fix issues as they arise. This update includes the following fixes:</p><p></p><p>▼// Updates &amp; Fixes</p><p>■ 2026-12-30 (UTC-5)</p><p><span>· Fixed a circumstantial issue where opening the BASIC AIC PLAN interface caused abnormal screen display.</span></p><p></p><p>■ 2026-12-29 (UTC-5)</p><p>· Fixed a circumstantial issue in the [Fungi Vision Test] Protocol Space of [Delver of the Cryptic - Esoteric Mycology] where certain puzzle mechanisms could be interacted with abnormally.</p><p>· Fixed a circumstantial issue in [Witch's Darkjack] where certain Witch Boons failed to take effect as intended.</p><p>· Fixed a circumstantial issue in [Witch's Darkjack] where using [Foil: Revenant] to discard a card could cause the bust tally to become abnormal.</p><p>· Adjusted the hotkeys for switching tabs in the [Player Info] interface of [Witch's Darkjack] on PC.</p><p>· Optimized the card sorting rules for the player's personal deck in [Witch's Darkjack].</p><p></p><p>■ 2026-12-15 (UTC-5)</p><p>· Fixed a circumstantial issue where [\"Conqueror\" Nefarith] could occasionally behave abnormally during the second phase of the [Nefarious Revealed: Nefarith] stage on difficulty Ⅶ or higher in [Umbral Monument: Despot Weaponized].</p><p>· Fixed a circumstantial issue where, when casting the ultimate of a non-controlled operator, the ultimate's animation did not play as intended.</p><p></p><p><span style=\"color: rgb(0, 0, 0);\">■ 2026-12-04 (UTC-5)</span></p><p>· <span style=\"color: rgb(0, 0, 0);\">Fixed an issue where, under certain circumstances, the controlled operator’s combat status was abnormal in the [Nefarious Revealed: Triaggelos] stage of [Umbral Monument: Despot Weaponized].</span></p><p></p><p>■ 2026-11-30 (UTC-5)</p><p>· Fixed an issue that caused [rainbow mushroom]'s collision hitbox to remain even after it disappeared.</p><p>· Improved the placement limit for pipe logistics units in the [Wuling – Old Dam] area.</p><p></p><p>■ 2026-11-27 (UTC-5)</p><p>· Fixed an issue where, under certain circumstances, defeating the enemies guarding the malignant threads in the side mission [Waffles to the Rescue: Return] would not complete the mission objective, preventing further progression.</p><p></p><p>■ 2026-11-26 (UTC-5)</p><p>· Fixed an issue where, during the side mission [Waffles to the Rescue: Adventure], prior to chatting with NPC [Roger], certain areas of the map were abnormally obstructed.</p><p>· Fixed a circumstantial issue where, during the side mission [Waffles to the Rescue: Adventure], the mission objective could not be completed while heading to the Dam Crest, thus preventing mission progression.</p><p>· Fixed an issue where equipping the personal device [Wuling Explosive Support Device] prevented certain rocks and walls from being demolished with the [Industrial Explosive].</p><p>· Fixed an issue where, under certain circumstances, weapon models displayed abnormally in the [Handcannon Display Section] of [OMV Dijiang - Display Section].</p><p>· Optimized a number of in-game textual expressions.</p><p></p><p>■ 2026-11-25 (UTC-5)</p><p>· Fixed the item description of [HC Wuling Battery]. This type of battery can be obtained through packaging facilities and used to generate power and charge facilities. However, it cannot be used as an outpost trading good.</p><p>· Fixed an issue where using the Bounce Device to reach the opposite platform in the fourth Protocol Space [Optical Offset] of the [Delver of the Cryptic - Fade Beyond the Painting] spatial set could cause the controlled operator to die after touching the ground, preventing further progress in the challenge.</p><p>· Fixed an issue on mobile where the Easy Tools switching hint was displayed abnormally during the tutorial on launching honey waffles.</p><p>· Improved the 6★ operator [Kay]'s movements under specific circumstances.</p><p>· Fixed an issue in the mission [Waffles to the Rescue: Return] where [Kay] acted abnormally in the cutscene after eliminating the Malignant Hyphal Mass.</p><p>· Fixed an issue where the levels of enemies encountered in [Severe Energy Alluvium: Old Dam] did not match those shown in [Enemy Intel].</p><p></p><p>The above updates and fixes will take effect after you restart the client. We sincerely apologize for any inconvenience caused.<br>Thank you for your continued interest and support for Arknights: Endfield, Endministrator!</p>",
             "linkType": 1
           }
         },
@@ -412,6 +418,24 @@
           }
         },
         {
+          "cid": "3023",
+          "format": "list",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 2,
+          "displayType": "rich_text",
+          "startAt": 1798601400,
+          "focus": 0,
+          "title": "Pallid Anomaly",
+          "header": "[Pallid Anomaly] Limited-Time Sign-In Event Details",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261228/54296cdebe26ea798cdd92dfa8f6219a.jpg\" data-width=\"1650\" data-height=\"300\"><p><span style=\"color: rgb(31, 35, 41);\"><strong>▼// Event Time</strong><br>Dec. 31, 2026 at 12:00 (server time) - Before version update and maintenance<br><br><strong>▼// Participation Requirements</strong><br>Complete main mission [Chapter I Process I: Break the Siege]<br><br><strong>▼// Event Details</strong><br>· Log into the game every day to claim sign-in rewards.<br>· Complete the 3-day sign-in to earn rich rewards, including [Basic HH Permit]×2 and [Oroberyl]×500.<br><br>※ Asia Server Time Zone: UTC+8<br>※ Americas / Europe Server Time Zone: UTC-5<br>※ Please check in-game for more details.</span></p>",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "3024",
           "format": "list",
           "type": 0,
@@ -480,6 +504,24 @@
           "jumpButton": null,
           "data": {
             "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261123/76db424ee5f8b8a25ef373597a65e2bc.jpg\" data-width=\"1650\" data-height=\"300\"><p>Dear Endministrator, <br>During the [Protocol Pass: Shroom World] period, you can access various support projects provided by the Arsenal Engineers through the [Protocol Pass] system. Upon the launch of each Protocol Pass season, the [Basic Supply] tier will be unlocked by default. By increasing your Pass Level, you can obtain rewards such as [Basic HH Permits], [Oroberyls], [Exchange Crates-o-Surprise], and [Progression Materials]. <br>The [Originium Supply] tier can be unlocked with [Origeometry] and grants [Basic HH Permit], [Sticker: Clingy &amp; Sweet], [Filter: Golden Sunset], and additional rewards such as [Weapon Supply: Shroom World], [Origeometry], and [Emergency Sanity Booster]. <br>Purchase the [Protocol Customized] tier to get [Profile: City of Shrooms and Honey], [Portrait Frame: Colors After a Bite], [Portrait: Homely Shrooms], plus bonus rewards such as [Weapon Supply: Shroom World], [Arsenal Ticket], and [Protocolized Weapon Pattern].<br><br><strong>▼// Availability </strong><br>Throughout the [Meeting You in the World o'Shrooms] version<br><br><strong>▼// Participation Criteria </strong><br>Complete main mission [Chapter I Process I: Break the Siege]<br><br><strong>▼// Protocol Pass Details </strong><br>· Activating the [Protocol Pass] unlocks the [Basic Supply] tier by default. You can purchase the [Protocol Customized] tier or spend [Origeometry] to unlock the [Originium Supply] tier for additional rewards and Pass EXP Earning Bonus. <br>· For each pass season, the [Originium Supply] and [Protocol Customized] tiers each contain a [Weapon Supply], which allows you to choose and acquire one of the season's featured 6★ weapons. [Protocolized Weapon Patterns] can raise the potential of any weapon provided by Protocol Pass [Weapon Supplies]. <br>· Complete various Pass Missions (some missions will become available after meeting certain criteria or over time), or take part in [Operational Manual - Daily Tasks] and claim the max daily Activity Points rewards to earn Pass EXP. Level up the Pass to unlock a variety of [Protocol Pass] rewards. <br>· After unlocking [Originium Supply] or [Protocol Customized], you can continue earning Pass EXP even after maxing out the [Protocol Pass] level. Any Pass EXP beyond the cap will accumulate to grant [Cycling Crates-o-Surprise] as rewards. The crate opens automatically upon receipt and grants a random [Oroberyl] reward, a random [Progression Material] reward and a random [Sanity Usage Permit] reward. <br>· Unlocking the [Originium Supply] / [Protocol Customized] tier of the seasonal Protocol Pass grants +3% / +3% EXP bonus respectively. Unlocking both tiers grants a +6% EXP bonus. <br>· For excessive purchases of [Protocol Customized] due to special circumstances, rewards from the [Protocol Customized] tier will not stack. Instead, an amount of [Origeometry] based on the value of the purchase will be returned to you. <br>· When the [Protocol Pass] season ends, any unclaimed pass level rewards shall be sent to your Mail.<br><br>※ Asia Server Time Zone: UTC+8 <br>※ Americas / Europe Server Time Zone: UTC-5 <br>※ For detailed rules, visit [Protocol Pass] in-game and check [Protocol Pass Details].<br></p>",
+            "linkType": 1
+          }
+        },
+        {
+          "cid": "4690",
+          "format": "list",
+          "type": 0,
+          "tab": "events",
+          "orderType": 1,
+          "orderWeight": 3,
+          "displayType": "rich_text",
+          "startAt": 1798601400,
+          "focus": 0,
+          "title": "Sanity Supply",
+          "header": "[Sanity Supply] Limited-Time Event Details",
+          "jumpButton": null,
+          "data": {
+            "html": "<img src=\"https://web-static.hg-cdn.com/upload/image/20261226/fe933ae2b965edf33bfeda9c9610b824.jpg\" data-width=\"1650\" data-height=\"300\"><p><strong>▼// Event Time</strong><br>Asia Server:<br>Dec. 31, 2026 at 04:00 - Jan. 7, 2027 at 04:00 (server time)<br>Americas / Europe Server:<br>Dec. 31, 2026 at 04:00 - Jan. 6, 2027 at 17:00 (server time)<br><br><strong>▼// Event Rewards</strong><br>During the event, complete specified missions every day to receive: [Emergency Sanity Booster]×4 and [Sanity Usage Permit]×8.<br><br><strong>▼// Participation Requirements</strong><br>Complete main mission [Chapter Ⅰ Process Ⅱ: Paving the Way]<br><br><strong>▼// Event Details</strong><br>· During the event, 3 Sanity Supply missions will be available daily. Complete the missions to earn rewards.<br>· Sanity Supply missions will be refreshed daily at 04:00 (server time). Please remember to claim the rewards promptly.<br><br>※ Asia Server Time Zone: UTC+8<br>※ Americas / Europe Server Time Zone: UTC-5<br>※ Please check in-game for more details.<br></p>",
             "linkType": 1
           }
         },
@@ -592,6 +634,25 @@
           }
         },
         {
+          "cid": "6414",
+          "format": "list",
+          "type": 0,
+          "tab": "news",
+          "orderType": 1,
+          "orderWeight": 4,
+          "displayType": "picture",
+          "startAt": 1798628400,
+          "focus": 0,
+          "title": "[Meeting You in the World o'Shrooms] Pioneer Log",
+          "header": "",
+          "jumpButton": null,
+          "data": {
+            "url": "https://web-static.hg-cdn.com/upload/image/20261230/04babbf35067fcaeda1a507f3b7a0a44.png",
+            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fweb%3Furl%3Dhttps%253A%252F%252Fevent.skport.com%252Factivity%252Fendfield_data_report%252Fmeeting%253Fheader%253D0%2526hg_media%253Dgame%2526hg_link_campaign%253Dannouncement%2526hg_link_name%253Dpioneerlog",
+            "linkType": 1
+          }
+        },
+        {
           "cid": "1356",
           "format": "list",
           "type": 0,
@@ -649,25 +710,6 @@
           }
         },
         {
-          "cid": "3027",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1796616000,
-          "focus": 0,
-          "title": "New Official Merch\\nNow Available",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261207/c0d36623762c2dbbb250b6ecb541370c.png",
-            "link": "https://store.gryphline.com",
-            "linkType": 1
-          }
-        },
-        {
           "cid": "7279",
           "format": "list",
           "type": 0,
@@ -683,25 +725,6 @@
           "data": {
             "url": "https://web-static.hg-cdn.com/upload/image/20261014/bd74ceb1d0966f27bcb237d49d520a5d.png",
             "link": "https://endfield.gryphline.com/special/whatsapp-bind?u8_token={u8_token}&server={server}",
-            "linkType": 1
-          }
-        },
-        {
-          "cid": "6419",
-          "format": "list",
-          "type": 0,
-          "tab": "news",
-          "orderType": 1,
-          "orderWeight": 4,
-          "displayType": "picture",
-          "startAt": 1796122800,
-          "focus": 0,
-          "title": "Daily Sign-in",
-          "header": "",
-          "jumpButton": null,
-          "data": {
-            "url": "https://web-static.hg-cdn.com/upload/image/20261201/f68a6bb7825f23def152e6249191aaa4.jpg",
-            "link": "https://static.skport.com/u-link/download.html?schema=skport%3A%2F%2Fweb%3Furl%3Dhttps%253A%252F%252Fstatic.skport.com%252Fu-link%252Fdownload.html%253Fschema%253Dskport%25253A%25252F%25252Fweb%25253Furl%25253Dhttps%2525253A%2525252F%2525252Fgame.skport.com%2525252Fendfield%2525252Fsign-in%2525253Fheader%2525253D0%25252526hg_media%2525253Dgame%25252526hg_link_campaign%2525253Dannouncement%25252526hg_link_name%2525253Dsignin",
             "linkType": 1
           }
         },

@@ -128,20 +128,20 @@
         "tabName": "กิจกรรม",
         "announcements": [
           {
+            "base_id": "127",
+            "content": "บันทึกผู้บุกเบิก",
+            "jump_url": "https://event.skport.com/activity/endfield_data_report/meeting?header=0&hg_media=launcher&hg_link_campaign=banner&hg_link_name=pioneerlog",
+            "start_ts": "1798628400000",
+            "id": "1953",
+            "need_token": false,
+            "pin": 0
+          },
+          {
             "base_id": "116",
             "content": "บันทึกความทรงจำของโอเปอเรเตอร์",
             "jump_url": "https://www.skport.com/article?id=2133095264384056449&hg_media=launcher&hg_link_campaign=banner&hg_link_name=carve",
             "start_ts": "1797591600000",
             "id": "1903",
-            "need_token": false,
-            "pin": 0
-          },
-          {
-            "base_id": "101",
-            "content": "ลงชื่อรายวัน",
-            "jump_url": "https://game.skport.com/endfield/sign-in?header=0&hg_media=launcher&hg_link_campaign=banner&hg_link_name=signin",
-            "start_ts": "1796122800000",
-            "id": "1818",
             "need_token": false,
             "pin": 0
           }
@@ -157,15 +157,6 @@
             "jump_url": "https://endfield.gryphline.com/news/7011",
             "start_ts": "1795519800000",
             "id": "1731",
-            "need_token": false,
-            "pin": 0
-          },
-          {
-            "base_id": "106",
-            "content": "New Official Merch Now Available ",
-            "jump_url": "https://store.gryphline.com",
-            "start_ts": "1796616000000",
-            "id": "1859",
             "need_token": false,
             "pin": 0
           },
