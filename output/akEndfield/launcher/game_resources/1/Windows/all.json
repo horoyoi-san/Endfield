@@ -3504,5 +3504,43 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2027-01-01T02:39:58.495+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Windows"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "13078852-8",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/main/13078852-8_SiWc6FhDI3rO9sjU/files"
+        },
+        {
+          "name": "initial",
+          "version": "13078852-8",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Windows/initial/13078852-8_071A19t0CtXg3Xd1/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_13078852-8_main_13078852-8",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "aWW9gxtd/64e55zvpvLIbNyTIzftKw53WNuCzOwG6OzixyaTTDeymRLLmjpwG/voC1859odErGSnT6aSUIr7pw=="
+        },
+        {
+          "key": "1d7d6",
+          "value": "nU+lbooqGtfPceDUCtI41qAwC8UkBbDZtt+pyGTBkY6H6mZ6kbwvJOqj7x6uZHrE4BFT8EYJj5ZSAy1rmKnslA=="
+        }
+      ]
+    }
   }
 ]

@@ -3980,5 +3980,43 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2027-01-01T02:40:02.322+00:00",
+    "req": {
+      "appCode": "6LL0KJuqHBVz33WK",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "78WBZZcd67UWVkuT",
+      "platform": "Android"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "13078852-8",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/main/13078852-8_wELgFinmnmJT8Hl3/files"
+        },
+        {
+          "name": "initial",
+          "version": "13078852-8",
+          "path": "https://beyond.hycdn.cn/6LL0KJuqHBVz33WK/1.7/resource/Android/initial/13078852-8_edwW95C8RAukeVqp/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_13078852-8_main_13078852-8",
+      "patch_index_path": "",
+      "domain": "https://beyond.hycdn.cn",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "f/fEyrJBLQxQQKqJ4m0EClWFE97gyBEaLPuGHLIfZshCxyPNkG0xP3pHgZ94YawYvzu80VWG6mjA35bNnwKk/g=="
+        },
+        {
+          "key": "1d7d6",
+          "value": "A8J+rfLeJHrlfAhBPrb/1jfsiAY/igwKaJStaACEUfpWmxH8xbhJBYddnhnvTEkqhHDTgnnix5x/0BMI/s9Iug=="
+        }
+      ]
+    }
   }
 ]
