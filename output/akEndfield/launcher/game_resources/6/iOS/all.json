@@ -4140,5 +4140,43 @@
         }
       ]
     }
+  },
+  {
+    "updatedAt": "2027-01-02T02:38:43.220+00:00",
+    "req": {
+      "appCode": "YDUTE5gscDZ229CW",
+      "gameVersion": "1.7",
+      "version": "1.7.2",
+      "randStr": "0JZrgEJ21r1lBwTl",
+      "platform": "iOS"
+    },
+    "rsp": {
+      "resources": [
+        {
+          "name": "main",
+          "version": "13078852-7",
+          "path": "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/iOS/main/13078852-7_C9JObHBzyKZrmTC7/files"
+        },
+        {
+          "name": "initial",
+          "version": "13078852-7",
+          "path": "https://beyond.hg-cdn.com/YDUTE5gscDZ229CW/1.7/resource/iOS/initial/13078852-7_hAkiFXbSou3WZzNw/files"
+        }
+      ],
+      "configs": "{\"kick_flag\":true}",
+      "res_version": "initial_13078852-7_main_13078852-7",
+      "patch_index_path": "",
+      "domain": "https://beyond.hg-cdn.com",
+      "resource_keys": [
+        {
+          "key": "1d7d4",
+          "value": "LuWSoclbG2byIrCNr9me93fPC7DP188YUqJHzmKEu5M2M+G1wPIAF9fRvDqurUOm4YgMvsmjsJmqi+JSWIcHgw=="
+        },
+        {
+          "key": "1d7d6",
+          "value": "YnjoG81z7S7/YVY2sgu54QVKXpusgkdCA2cGVSXmVD2+FnzlH1sWuE6irXKQhnCkhBr5OdbGxstoJ1y2obrKHQ=="
+        }
+      ]
+    }
   }
 ]
